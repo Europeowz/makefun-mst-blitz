@@ -50,7 +50,7 @@ def solve(data):
         v = nums[i + 1]
         w = nums[i + 2]
         i += 3
-        if u != v:
+        if u-v:
             append((w, u, v))
     edges.sort()
     parent = list(range(n))
@@ -76,7 +76,7 @@ def solve(data):
             taken += 1
             if taken == need:
                 break
-    return (str(total) if taken == need else "-1") + "\n"
+    return f"{total if taken == need else -1}\n"
 
 
 def main():
